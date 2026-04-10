@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ivory: #f6f1e8;
+  --color-faience: #2f5f75;
+  --color-sand: #e7d7c2;
+  --color-mist: #d7dadd;
+  --color-terracotta: #b06d52;
+  --color-ink: #1f2f38;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+.font-display {
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+}
+
+.font-body {
+  font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.content-grid {
+  @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.rich-content {
+  @apply space-y-8 text-base leading-8 text-ink;
+  color: rgb(31 47 56 / 0.75);
+}
+
+.rich-content h2 {
+  @apply font-display text-3xl text-ink;
+}
